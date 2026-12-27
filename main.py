@@ -75,6 +75,7 @@ def main():
     assert len(winner) <= 75, "target: <=75 chars"
     assert "12%" in winner, "on subject: dying at 12 percent"
     assert ranked[0][6] >= 3, "at least 3 concrete specifics"
+    assert winner.endswith(PUNCH_ENDINGS), "punchline must land on the final word"
     print(f"\nWinner ({len(winner)} chars, {ranked[0][6]} specifics): {winner}")
 
     try:
